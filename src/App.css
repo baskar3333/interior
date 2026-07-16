@@ -27,9 +27,6 @@ button{
 button:hover{
     transform:scale(1.05);
 }
-
-/* ================= HEADER ================= */
-
 .menu-bar{
     width:100%;
     display:flex;
@@ -63,7 +60,7 @@ button:hover{
 .menu-list{
     display:flex;
     align-items:center;
-    gap:30px;
+    gap:25px;
     list-style:none;
 }
 
@@ -71,45 +68,19 @@ button:hover{
     list-style:none;
 }
 
-.nav-btn{
-    background:transparent;
-    border:none;
-    outline:none;
-    font-size:15px;
-    font-weight:600;
-    color:#000;
-    cursor:pointer;
-    padding:0;
-    transition:.3s;
-}
-
-.nav-btn:hover{
-    color:green;
-}
-
-.nav-btn:focus{
-    outline:none;
-}
-
-.nav-btn:active{
-    border:none;
-}
-
 .menu-list a{
-    text-decoration: none;
-    color: #000;
-    font-size: 32px;
-    font-weight: 700;
-    background: transparent;
+    text-decoration:none;
+    color:#000;
+    font-size:20px;
     border: none;
-    outline: none;
-    padding: 0;
-    box-shadow: none;
+    transition:.3s;
+    cursor: pointer;
 }
 
 .menu-list a:hover{
-    color: green;
+    color:green;
 }
+
 .menu-list a.active{
     color:green;
     font-weight:bold;
@@ -139,14 +110,11 @@ button:hover{
     font-size:32px;
     cursor:pointer;
 }
-
-/* ================= LOGIN MODAL ================= */
-
 .login-modal{
     position:fixed;
     inset:0;
     background:rgba(0,0,0,.5);
-    display:flex;
+    display:none;
     justify-content:center;
     align-items:center;
     z-index:9999;
@@ -171,7 +139,6 @@ button:hover{
     margin-bottom:15px;
     border:1px solid #ccc;
     border-radius:10px;
-    outline:none;
 }
 
 .login-submit{
@@ -191,9 +158,6 @@ button:hover{
     font-size:30px;
     cursor:pointer;
 }
-
-/* ================= HERO ================= */
-
 .content{
     width:90%;
     margin:80px auto;
@@ -221,7 +185,6 @@ button:hover{
     color:#fff;
     font-size:18px;
 }
-
 .image-wrapper1{
     width:90%;
     height:600px;
@@ -249,7 +212,6 @@ button:hover{
     right:0;
     top:0;
 }
-/* ================= ABOUT ================= */
 
 #about{
     width:90%;
@@ -336,8 +298,6 @@ button:hover{
     height:40px;
 }
 
-/* ================= SERVICES ================= */
-
 #service{
     width:90%;
     margin:100px auto;
@@ -355,10 +315,8 @@ button:hover{
     border:1px solid #ddd;
     border-radius:20px;
     overflow:hidden;
-    transition:.4s;
-    background:#fff;
+    padding:0;
 }
-
 .parent4-card:hover{
     transform:translateY(-10px);
     box-shadow:0 15px 30px rgba(0,0,0,.15);
@@ -371,16 +329,13 @@ button:hover{
     display:block;
 }
 
-.para3{
-    padding:20px;
-    margin:0;
-    line-height:28px;
-    text-align:center;
-    color:#555;
-    font-size:17px;
-}
-/* ================= FACEBOOK ================= */
 
+.para3{
+    padding:15px;
+    margin:0;
+    line-height:24px;
+    text-align:center;
+}
 .parent5{
     text-align:center;
     margin:100px 0 50px;
@@ -408,15 +363,10 @@ button:hover{
     background:#fff;
 }
 
-.fb{
-    width:50%;
-}
-
 .parent6media{
-    width:100%;
+    width:80%;
     height:450px;
     object-fit:cover;
-    display:block;
 }
 
 .para4{
@@ -439,8 +389,64 @@ button:hover{
     margin-top:30px;
     font-size:22px;
 }
+@media(max-width:768px){
 
-/* ================= CONTACT ================= */
+#parent2 h1{
+    font-size:32px;
+}
+
+#parent2 p{
+    width:100%;
+    font-size:16px;
+}
+
+.content2,
+.content3,
+.content4,
+{
+    width:100%;
+}
+
+.parentfb{
+    width:90%;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border:1px solid #ddd;
+    border-radius:20px;
+    overflow:hidden;
+    background:#fff;
+}
+
+.parentfb > div:first-child{
+    width:100%;
+    height:
+}
+
+.parent6media{
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+    border-radius:0;
+}
+
+.para4{
+    width:100%;
+    padding:25px;
+    text-align:center;
+}
+
+.Facebook{
+    font-size:32px;
+}
+
+.para10{
+    font-size:16px;
+}
+
+}
 
 .parent7{
     width:90%;
@@ -453,6 +459,7 @@ button:hover{
 
 .content5{
     width:45%;
+    order: 1;
 }
 
 .contact{
@@ -485,7 +492,6 @@ button:hover{
     border-radius:12px;
     background:#f3f3f3;
     font-size:16px;
-    outline:none;
 }
 
 .input3{
@@ -506,11 +512,11 @@ button:hover{
 .button10:hover{
     background:#0b8f0b;
 }
-
 .image-wrapper2{
     width:45%;
-    height:620px;
+    height: 620px;
     position:relative;
+    order: 2;
 }
 
 .lastimg{
@@ -525,21 +531,18 @@ button:hover{
     right:0;
     top:0;
 }
-
 .lastimg2{
     width:75%;
     height:420px;
     left:0;
     top:140px;
-    border:8px solid #fff;
+    border:8px solid white;
     box-shadow:0 15px 30px rgba(0,0,0,.2);
 }
 
-/* ================= FOOTER ================= */
-
 .footer{
     background:#1d1d1d;
-    color:#fff;
+    color:white;
     text-align:center;
     padding:45px 20px;
     margin-top:80px;
@@ -553,4 +556,502 @@ button:hover{
 .footer p{
     color:#ddd;
     font-size:16px;
+}
+#topBtn{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:green;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+    display:none;
+    z-index:999;
+}
+
+@media (max-width:1180px){
+
+.icon h2{
+    font-size:26px;
+}
+
+.menu-list{
+    gap:12px;
+}
+
+.menu-list a{
+    font-size:16px;
+}
+
+.login{
+    width:90px;
+}
+
+.get-started{
+    width:130px;
+    font-size:16px;
+}
+
+}
+
+@media(max-width:1024px){
+
+    .parent7{
+        flex-direction:column;
+        align-items:center;
+        gap:50px;
+    }
+
+    .content5{
+        width:90%;
+    }
+
+    .image-wrapper2{
+        width:90%;
+        height:620px;
+        position:relative;
+        display:block;
+        margin:auto;
+    }
+
+    .lastimg{
+        position:absolute;
+    }
+
+    .lastimg1{
+        width:60%;
+        height:100%;
+        right:0;
+        top:0;
+    }
+
+    .lastimg2{
+        width:75%;
+        height:420px;
+        left:0;
+        top:140px;
+        border:8px solid white;
+    }
+
+}
+
+
+
+
+@media(max-width:906px){
+
+
+	.menu-bar{
+	    padding:15px 20px;
+	    position:relative;
+	}
+
+	.icon h2{
+	    font-size:24px;
+	}
+
+	.home-icon{
+	    width:45px;
+	    height:45px;
+	}
+
+	.menu{
+	    display:block;
+	    font-size:30px;
+	}
+
+	.menu-list{
+	    position:absolute;
+	    top:80px;
+	    left:0;
+	    width:100%;
+	    background:#fff;
+	    display:none;
+	    flex-direction:column;
+	    align-items:center;
+	    gap:20px;
+	    padding:20px;
+	    box-shadow:0 10px 20px rgba(0,0,0,.15);
+	}
+
+	.show-menu{
+	    display:flex;
+	}
+
+	.menu-list li{
+	    width:100%;
+	    text-align:center;
+	}
+
+	.login,
+	.get-started{
+	    width:180px;
+	}
+
+	.title{
+	    font-size:36px;
+	    line-height:48px;
+	}
+
+	.para1{
+	    font-size:16px;
+	}
+
+	.image-wrapper1{
+	    height:auto;
+	}
+
+	.image{
+	    position:static;
+	    width:100%;
+	    height:260px;
+	    margin-bottom:20px;
+	}
+}
+@media (max-width:768px){
+
+    .menu-bar{
+        padding:15px 20px;
+        position:relative;
+    }
+
+    .icon h2{
+        font-size:24px;
+    }
+
+    .home-icon{
+        width:45px;
+        height:45px;
+    }
+
+    .menu{
+        display:block;
+        font-size:30px;
+    }
+
+    .menu-list{
+        position:absolute;
+        top:80px;
+        left:0;
+        width:100%;
+        background:#fff;
+        display:none;
+        flex-direction:column;
+        align-items:center;
+        gap:20px;
+        padding:20px;
+        box-shadow:0 10px 20px rgba(0,0,0,.15);
+        z-index:1000;
+    }
+
+    .show-menu{
+        display:flex;
+    }
+
+    .menu-list li{
+        width:100%;
+        text-align:center;
+    }
+
+    .login,
+    .get-started{
+        width:180px;
+    }
+
+    .title{
+        font-size:36px;
+        line-height:48px;
+    }
+
+    .para1{
+        font-size:16px;
+        line-height:30px;
+    }
+
+    .image-wrapper1{
+        height:auto;
+    }
+
+    .image{
+        position:static;
+        width:100%;
+        height:260px;
+        margin-bottom:20px;
+    }
+
+    #parent2 h1{
+        font-size:32px;
+    }
+
+    #parent2 p{
+        width:100%;
+        font-size:16px;
+    }
+
+    .content2,
+    .content3,
+    .content4{
+        width:100%;
+    }
+
+    .parent4{
+        gap:20px;
+    }
+
+    .parent4-card{
+        width:95%;
+        margin:auto;
+    }
+
+    .images{
+        width:100%;
+        height:220px;
+    }
+
+
+    .parentfb{
+        flex-direction:column;
+    }
+
+    .fb{
+        width:100%;
+    }
+
+    .parent6media{
+        width:100%;
+        height:auto;
+        border-radius:20px;
+    }
+
+    .para4{
+        width:100%;
+        padding:25px;
+        text-align:center;
+    }
+
+    .Facebook{
+        font-size:34px;
+    }
+
+    .para10{
+        font-size:16px;
+    }
+
+    .parent7{
+        flex-direction:column;
+        gap:50px;
+        margin:80px auto;
+    }
+
+    .content5{
+        width:100%;
+        order:1;
+    }
+
+    .title3{
+        font-size:40px;
+        line-height:52px;
+    }
+
+    .button10{
+        width:100%;
+    }
+
+    .image-wrapper2{
+        width:100%;
+        height:500px;
+        position:relative;
+        order:2;
+    }
+
+    .lastimg{
+        position:absolute;
+    }
+
+    .lastimg1{
+        width:60%;
+        height:100%;
+        right:0;
+        top:0;
+    }
+
+    .lastimg2{
+        width:75%;
+        height:320px;
+        left:0;
+        top:120px;
+        border:8px solid #fff;
+    }
+
+    .footer{
+        margin-top:40px;
+        padding:40px 20px;
+    }
+
+    .footer h3{
+        font-size:28px;
+    }
+
+}
+
+
+@media (max-width:480px){
+
+    .menu-bar{
+        padding:15px;
+    }
+
+    .icon h2{
+        font-size:20px;
+    }
+
+    .home-icon{
+        width:40px;
+        height:40px;
+    }
+
+    .menu{
+        display:block;
+    }
+
+    .menu-list{
+        top:70px;
+    }
+
+    .title{
+        font-size:30px;
+        line-height:40px;
+    }
+
+    .para1{
+        font-size:15px;
+        line-height:28px;
+    }
+
+    .button1{
+        width:180px;
+    }
+    .image-wrapper1{
+        height:auto;
+    }
+
+    .image{
+        position:static;
+        width:100%;
+        height:220px;
+        margin-bottom:15px;
+    }
+
+    #parent2 h1{
+        font-size:30px;
+    }
+
+    #parent2 p{
+        width:100%;
+        font-size:15px;
+    }
+
+    .content2,
+    .content3,
+    .content4{
+        width:100%;
+    }
+    .parent4-card{
+        width:100%;
+    }
+
+    .images{
+        height:220px;
+    }
+    .parentfb{
+        flex-direction:column;
+    }
+
+    .fb{
+        width:100%;
+    }
+
+    .parent6media{
+        width:100%;
+        height:auto;
+        border-radius:20px;
+    }
+
+    .para4{
+        width:100%;
+        padding:20px;
+        text-align:center;
+    }
+
+    .Facebook{
+        font-size:30px;
+    }
+
+    .para10{
+        font-size:15px;
+        line-height:28px;
+    }
+    .parent7{
+        flex-direction:column;
+        gap:40px;
+        margin:60px auto;
+    }
+
+    .content5{
+        width:100%;
+        order:1;
+    }
+
+    .title3{
+        font-size:30px;
+        line-height:40px;
+    }
+
+    .button10{
+        width:100%;
+    }
+
+    .image-wrapper2{
+        width:100%;
+        height:340px;
+        position:relative;
+        order:2;
+    }
+
+    .lastimg{
+        position:absolute;
+    }
+
+    .lastimg1{
+        width:60%;
+        height:100%;
+        right:0;
+        top:0;
+    }
+
+    .lastimg2{
+        width:75%;
+        height:220px;
+        left:0;
+        top:70px;
+        border:6px solid #fff;
+    }
+
+    .footer{
+        margin-top:20px;
+        padding:35px 15px;
+    }
+
+    .footer h3{
+        font-size:26px;
+    }
+
+    .footer p{
+        font-size:14px;
+    }
+
 }
