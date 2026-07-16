@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/interior/static/css/main.a5327249.css",
+    "main.js": "/interior/static/js/main.48c7000e.js",
+    "static/js/453.f73061bf.chunk.js": "/interior/static/js/453.f73061bf.chunk.js",
+    "static/media/img2.png": "/interior/static/media/img2.6db38ba3dc425e35b1c8.png",
+    "static/media/last.png": "/interior/static/media/last.7fdbc65819cb085a28eb.png",
+    "static/media/img1.png": "/interior/static/media/img1.aef00c4d1608ea553a38.png",
+    "static/media/Container.png": "/interior/static/media/Container.d9c50310c1056082db99.png",
+    "static/media/last1.png": "/interior/static/media/last1.7396c108709f9136caf9.png",
+    "static/media/image2.png": "/interior/static/media/image2.5410c8761132cf3c75bc.png",
+    "static/media/image3.png": "/interior/static/media/image3.65cf8f72f85e593380db.png",
+    "static/media/image1.png": "/interior/static/media/image1.bab75dd033c25b06e0b8.png",
+    "static/media/image13.jpg": "/interior/static/media/image13.07671a7d58926d86f9e1.jpg",
+    "static/media/image12.webp": "/interior/static/media/image12.a0f3f48524421054cbd6.webp",
+    "static/media/image11.jpg": "/interior/static/media/image11.6b33f117b92c8591e17e.jpg",
+    "index.html": "/interior/index.html",
+    "main.a5327249.css.map": "/interior/static/css/main.a5327249.css.map",
+    "main.48c7000e.js.map": "/interior/static/js/main.48c7000e.js.map",
+    "453.f73061bf.chunk.js.map": "/interior/static/js/453.f73061bf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a5327249.css",
+    "static/js/main.48c7000e.js"
+  ]
+}
