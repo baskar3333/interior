@@ -406,6 +406,21 @@ button:hover{
 {
     width:100%;
 }
+.nav-btn {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 0;
+}
+
+.menu {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
 
 .parentfb{
     width:90%;

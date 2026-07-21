@@ -26,47 +26,51 @@ const Header = ({ setShowLogin }) => {
         />
         <h2>ElegantInteriors</h2>
       </div>
-      
 
       <ul className={menuOpen ? "menu-list show-menu" : "menu-list"}>
         <li>
-          <a
+          <button
+            type="button"
             className="nav-btn"
             onClick={() => scrollToSection("home")}
           >
             Home
-          </a>
-        </li>
-
-        <li>
-          <a
-            className="nav-btn"
-            onClick={() => scrollToSection("about")}
-          >
-            About
-          </a>
-        </li>
-
-        <li>
-          <a
-            className="nav-btn"
-            onClick={() => scrollToSection("service")}
-          >
-            Services
-          </a>
-        </li>
-
-        <li>
-          <a
-            className="nav-btn"
-            onClick={() => scrollToSection("contact")}
-          >
-            Contact
-          </a>
+          </button>
         </li>
 
         <li>
           <button
+            type="button"
+            className="nav-btn"
+            onClick={() => scrollToSection("about")}
+          >
+            About
+          </button>
+        </li>
+
+        <li>
+          <button
+            type="button"
+            className="nav-btn"
+            onClick={() => scrollToSection("service")}
+          >
+            Services
+          </button>
+        </li>
+
+        <li>
+          <button
+            type="button"
+            className="nav-btn"
+            onClick={() => scrollToSection("contact")}
+          >
+            Contact
+          </button>
+        </li>
+
+        <li>
+          <button
+            type="button"
             className="login"
             onClick={() => {
               setShowLogin(true);
@@ -79,6 +83,7 @@ const Header = ({ setShowLogin }) => {
 
         <li>
           <button
+            type="button"
             className="get-started"
             onClick={() => scrollToSection("contact")}
           >
@@ -87,12 +92,13 @@ const Header = ({ setShowLogin }) => {
         </li>
       </ul>
 
-      <div
+      <button
+        type="button"
         className="menu"
         onClick={() => setMenuOpen(!menuOpen)}
       >
         ☰
-      </div>
+      </button>
     </header>
   );
 };
